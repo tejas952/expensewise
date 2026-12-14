@@ -1,0 +1,13 @@
+{
+  "name": "expensewise",
+  "version": "1.0.0",
+  "description": "A TypeScript expense and budget tracker with charts and CSV export",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}

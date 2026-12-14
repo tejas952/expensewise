@@ -1,0 +1,33 @@
+:root{--bg:#0c1119;--card:#161d28;--text:#e7edf7;--muted:#94a2b8;--accent:#38d39f;--warn:#ff7a7a;--line:#283344}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:34px 18px 60px}
+h1{font-size:2.3rem;margin:0;letter-spacing:-1px}
+h1 span{color:var(--accent)}
+.sub{color:var(--muted);margin:6px 0 24px}
+h2{margin:0 0 14px;font-size:.95rem;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px}
+.row{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr auto;gap:8px}
+input,select,button{font:inherit}
+input,select{width:100%;background:#0f151f;border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--text);font-size:.9rem}
+input:focus,select:focus{outline:none;border-color:var(--accent)}
+.btn{background:var(--accent);color:#06251c;border:none;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}
+.btn.ghost{background:#222b3a;color:var(--text);font-weight:500}
+.budget{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.budget label{display:flex;align-items:center;gap:8px}
+.budget input{width:110px}
+.progress{height:10px;background:#222b3a;border-radius:99px;margin:16px 0 8px;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.progress i.over{background:var(--warn)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.chart{display:grid;gap:10px}
+.bar-row{display:grid;grid-template-columns:95px 1fr 70px;align-items:center;gap:10px;font-size:.85rem}
+.bar-track{height:12px;background:#222b3a;border-radius:99px;overflow:hidden}
+.bar-track i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#5b8cff)}
+.bar-row small{text-align:right;color:var(--muted)}
+.item{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.item .info{flex:1}
+.item .info small{display:block;color:var(--muted)}
+.item strong{color:var(--accent)}
+.item button{background:transparent;border:none;color:var(--muted);cursor:pointer;font-size:1.2rem}
+@media(max-width:700px){.row,.grid{grid-template-columns:1fr}}
